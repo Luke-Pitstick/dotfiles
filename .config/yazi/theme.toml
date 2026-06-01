@@ -1,0 +1,133 @@
+# Yazi theme - Transparent with teal-blue accents
+
+[mgr]
+cwd = { fg = "#7dcfff" }
+
+# Hovered item - transparent-friendly
+hovered = { fg = "#c0caf5", bg = "#414868", bold = true }
+preview_hovered = { underline = true }
+
+# Find keyword
+find_keyword = { fg = "#e0af68", bold = true }
+find_position = { fg = "#bb9af7", bg = "reset", italic = true }
+
+# Marker
+marker_copied = { fg = "#9ece6a", bg = "#9ece6a" }
+marker_cut = { fg = "#f7768e", bg = "#f7768e" }
+marker_marked = { fg = "#7dcfff", bg = "#7dcfff" }
+marker_selected = { fg = "#bb9af7", bg = "#bb9af7" }
+
+# Tab - semi-transparent
+tab_active = { fg = "#c0caf5", bg = "#414868", bold = true }
+tab_inactive = { fg = "#565f89", bg = "reset" }
+tab_width = 1
+
+# Count
+count_copied = { fg = "#1a1b26", bg = "#9ece6a" }
+count_cut = { fg = "#1a1b26", bg = "#f7768e" }
+count_selected = { fg = "#1a1b26", bg = "#bb9af7" }
+
+# Border
+border_symbol = "│"
+border_style = { fg = "#3b4261" }
+
+[status]
+separator_open = ""
+separator_close = ""
+separator_style = { fg = "reset", bg = "reset" }
+
+# Mode - teal-blue to match your music player
+mode_normal = { fg = "#1a1b26", bg = "#7dcfff", bold = true }
+mode_select = { fg = "#1a1b26", bg = "#9ece6a", bold = true }
+mode_unset = { fg = "#1a1b26", bg = "#f7768e", bold = true }
+
+# Progress
+progress_label = { fg = "#c0caf5", bold = true }
+progress_normal = { fg = "#7dcfff", bg = "reset" }
+progress_error = { fg = "#f7768e", bg = "reset" }
+
+# Permissions
+permissions_t = { fg = "#7dcfff" }
+permissions_r = { fg = "#e0af68" }
+permissions_w = { fg = "#f7768e" }
+permissions_x = { fg = "#9ece6a" }
+permissions_s = { fg = "#565f89" }
+
+[input]
+border = { fg = "#7dcfff" }
+title = {}
+value = {}
+selected = { reversed = true }
+
+[pick]
+border = { fg = "#7dcfff" }
+active = { fg = "#bb9af7", bold = true }
+inactive = {}
+
+[confirm]
+border = { fg = "#7dcfff" }
+title = {}
+content = {}
+list = {}
+btn_yes = { bg = "#9ece6a" }
+btn_no = { bg = "#f7768e" }
+btn_labels = ["  Yes  ", "  No  "]
+
+[completion]
+border = { fg = "#7dcfff" }
+active = { fg = "#bb9af7", bold = true }
+inactive = {}
+icon_file = ""
+icon_folder = ""
+icon_command = ""
+
+[tasks]
+border = { fg = "#7dcfff" }
+title = {}
+hovered = { fg = "#bb9af7", underline = true }
+
+[which]
+cols = 3
+mask = { bg = "reset" }
+cand = { fg = "#7dcfff" }
+rest = { fg = "#565f89" }
+desc = { fg = "#bb9af7" }
+separator = " → "
+separator_style = { fg = "#565f89" }
+
+[help]
+on = { fg = "#7dcfff" }
+run = { fg = "#bb9af7" }
+desc = {}
+hovered = { reversed = true, bold = true }
+footer = { fg = "#c0caf5", bg = "#414868" }
+
+[notify]
+title_info = { fg = "#7dcfff" }
+title_warn = { fg = "#e0af68" }
+title_error = { fg = "#f7768e" }
+icon_info = ""
+icon_warn = ""
+icon_error = ""
+
+[filetype]
+rules = [
+    # Images
+    { mime = "image/*", fg = "#bb9af7" },
+
+    # Media
+    { mime = "{audio,video}/*", fg = "#e0af68" },
+
+    # Archives
+    { mime = "application/{zip,rar,7z*,tar,gzip,xz,bzip*,zstd}", fg = "#f7768e" },
+
+    # Documents
+    { mime = "application/{pdf,doc,rtf}", fg = "#9ece6a" },
+
+    # Fallback - muted text, teal folders
+    { name = "*", fg = "#a9b1d6" },
+    { name = "*/", fg = "#7dcfff" },
+]
+
+[icon]
+# Use prepend_rules or append_rules if you want to extend default icons

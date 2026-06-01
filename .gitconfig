@@ -1,0 +1,7 @@
+[user]
+	name = Luke Pitstick
+	email = lukepitstick06@gmail.com
+[init]
+	defaultBranch = main
+[core]
+	autocrlf = input

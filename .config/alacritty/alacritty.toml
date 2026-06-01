@@ -1,0 +1,23 @@
+# ~/.config/alacritty/alacritty.toml
+
+[window]
+# Add some padding around the window edges
+padding.x = 3
+padding.y = 3
+
+[font]
+# Font configuration
+normal.family = "JetBrainsMono Nerd Font"
+size = 12.0
+
+[terminal.shell]
+program = "sh"
+args = [
+  "-c",
+  "if [ -z \"$TMUX\" ]; then /opt/homebrew/bin/tmux new-session -A -s main \\; source-file ~/.tmux.conf; else zsh; fi",
+]
+
+# NEW: Paste the entire [colors] block from the theme you chose here
+# For example, Catppuccin
+[colors]
+draw_bold_text_with_bright_colors = false

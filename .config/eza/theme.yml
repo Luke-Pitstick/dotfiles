@@ -1,0 +1,173 @@
+# Pastel Forest theme for eza (matches Helix/Neovim theme)
+
+filenames: {}
+extensions: {}
+
+filekinds:
+  directory:
+    foreground: "#7ba884"  # green
+  symlink:
+    foreground: "#7aa2f7"  # blue
+  executable:
+    foreground: "#9ece6a"  # green_soft
+  file:
+    foreground: "#f5f2e9"  # cream
+  pipe:
+    foreground: "#e0af68"  # yellow
+  socket:
+    foreground: "#d28ea6"  # pink
+  block_device:
+    foreground: "#ff9e64"  # orange
+  char_device:
+    foreground: "#ff9e64"  # orange
+  broken_symlink:
+    foreground: "#f7768e"  # red
+  missing_symlink_target:
+    foreground: "#f7768e"  # red
+
+perms:
+  user_read:
+    foreground: "#e0af68"  # yellow
+  user_write:
+    foreground: "#f7768e"  # red
+  user_execute_file:
+    foreground: "#9ece6a"  # green_soft
+  user_execute_other:
+    foreground: "#9ece6a"  # green_soft
+  group_read:
+    foreground: "#e0af68"  # yellow
+  group_write:
+    foreground: "#f7768e"  # red
+  group_execute:
+    foreground: "#9ece6a"  # green_soft
+  other_read:
+    foreground: "#e0af68"  # yellow
+  other_write:
+    foreground: "#f7768e"  # red
+  other_execute:
+    foreground: "#9ece6a"  # green_soft
+  special_user_file:
+    foreground: "#d28ea6"  # pink
+  special_other:
+    foreground: "#d28ea6"  # pink
+  attribute:
+    foreground: "#636e72"  # muted
+
+size:
+  number_byte:
+    foreground: "#9ece6a"  # green_soft
+  number_kilo:
+    foreground: "#9ece6a"  # green_soft
+  number_mega:
+    foreground: "#e0af68"  # yellow
+  number_giga:
+    foreground: "#ff9e64"  # orange
+  number_huge:
+    foreground: "#f7768e"  # red
+  unit_byte:
+    foreground: "#636e72"  # muted
+  unit_kilo:
+    foreground: "#636e72"  # muted
+  unit_mega:
+    foreground: "#636e72"  # muted
+  unit_giga:
+    foreground: "#636e72"  # muted
+  unit_huge:
+    foreground: "#636e72"  # muted
+
+users:
+  user_you:
+    foreground: "#f5f2e9"  # cream
+  user_other:
+    foreground: "#636e72"  # muted
+  group_yours:
+    foreground: "#f5f2e9"  # cream
+  group_other:
+    foreground: "#636e72"  # muted
+
+links:
+  normal:
+    foreground: "#d28ea6"  # pink
+  multi_link_file:
+    foreground: "#d28ea6"  # pink
+
+git:
+  new:
+    foreground: "#9ece6a"  # green_soft
+  modified:
+    foreground: "#e0af68"  # yellow
+  deleted:
+    foreground: "#f7768e"  # red
+  renamed:
+    foreground: "#7aa2f7"  # blue
+  ignored:
+    foreground: "#636e72"  # muted
+  conflicted:
+    foreground: "#f7768e"  # red
+
+git_repo:
+  branch_main:
+    foreground: "#7ba884"  # green
+  branch_other:
+    foreground: "#d28ea6"  # pink
+  git_clean:
+    foreground: "#9ece6a"  # green_soft
+  git_dirty:
+    foreground: "#e0af68"  # yellow
+
+security_context:
+  colon:
+    foreground: "#636e72"  # muted
+  user:
+    foreground: "#7aa2f7"  # blue
+  role:
+    foreground: "#d28ea6"  # pink
+  typ:
+    foreground: "#9ece6a"  # green_soft
+  range:
+    foreground: "#ff9e64"  # orange
+
+file_type:
+  image:
+    foreground: "#d28ea6"  # pink
+  video:
+    foreground: "#d28ea6"  # pink
+  music:
+    foreground: "#7aa2f7"  # blue
+  crypto:
+    foreground: "#9ece6a"  # green_soft
+  document:
+    foreground: "#f5f2e9"  # cream
+  compressed:
+    foreground: "#ff9e64"  # orange
+  temp:
+    foreground: "#636e72"  # muted
+  compiled:
+    foreground: "#636e72"  # muted
+  build:
+    foreground: "#e0af68"  # yellow
+  source:
+    foreground: "#9ece6a"  # green_soft
+
+punctuation:
+  foreground: "#636e72"  # muted
+
+date:
+  foreground: "#7aa2f7"  # blue
+
+inode:
+  foreground: "#d28ea6"  # pink
+
+blocks:
+  foreground: "#ff9e64"  # orange
+
+header:
+  foreground: "#f5f2e9"  # cream
+  is_bold: true
+
+octal:
+  foreground: "#d28ea6"  # pink
+
+flags:
+  foreground: "#ff9e64"  # orange
+

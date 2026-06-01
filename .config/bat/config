@@ -1,0 +1,9 @@
+# Use terminal colors (matches your terminal theme)
+--theme="base16"
+
+# Show line numbers
+--style="numbers,changes,header"
+
+# Use italic text
+--italic-text=always
+

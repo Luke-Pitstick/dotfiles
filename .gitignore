@@ -1,0 +1,20 @@
+.DS_Store
+*.bak
+*.tmp
+*.swp
+
+# Shell/editor runtime state
+.zcompdump*
+.zsh_history
+.bash_history
+.viminfo
+
+# Credential stores and machine-local auth state
+.config/gcloud/
+.config/gh/hosts.yml
+.config/earthengine/
+.config/nia/api_key
+.config/neonctl/credentials.json
+.config/github-copilot/
+.ssh/
+

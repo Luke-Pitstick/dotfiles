@@ -1,0 +1,60 @@
+theme = "pastel_forest"
+
+[editor]
+line-number = "relative"
+cursorline = true
+color-modes = true
+auto-info = true
+idle-timeout = 50
+completion-timeout = 50
+preview-completion-insert = true
+completion-replace = true
+bufferline = "multiple"
+true-color = true
+rulers = [100]
+
+[editor.cursor-shape]
+normal = "bar"
+insert = "bar"
+select = "bar"
+
+[editor.statusline]
+left = ["mode", "spinner", "version-control", "file-name", "file-modification-indicator"]
+center = []
+right = ["diagnostics", "selections", "position", "file-encoding", "file-type"]
+separator = "│"
+mode.normal = "NORMAL"
+mode.insert = "INSERT"
+mode.select = "SELECT"
+
+[editor.lsp]
+display-messages = true
+display-inlay-hints = true
+display-signature-help-docs = true
+snippets = true
+auto-signature-help = true
+
+[editor.inline-diagnostics]
+cursor-line = "hint"
+other-lines = "error"
+
+[editor.indent-guides]
+render = true
+character = "│"
+skip-levels = 1
+
+[editor.file-picker]
+hidden = false
+git-ignore = true
+git-global = true
+
+[editor.auto-pairs]
+'(' = ')'
+'{' = '}'
+'[' = ']'
+'"' = '"'
+'`' = '`'
+"'" = "'"
+
+[editor.soft-wrap]
+enable = false

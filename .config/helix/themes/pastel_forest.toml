@@ -1,0 +1,182 @@
+# Pastel Forest Theme
+# Matches tmux cream/green/pink aesthetic
+# Transparent background - NO PURPLE
+
+# UI Elements - transparent backgrounds
+"ui.background" = { }
+"ui.window" = { fg = "muted" }
+"ui.linenr" = { fg = "muted" }
+"ui.linenr.selected" = { fg = "cream", modifiers = ["bold"] }
+"ui.cursorline" = { bg = "bg_highlight" }
+"ui.statusline" = { fg = "cream", bg = "bg_dark" }
+"ui.statusline.inactive" = { fg = "muted", bg = "bg_dark" }
+"ui.statusline.normal" = { fg = "bg_dark", bg = "green", modifiers = ["bold"] }
+"ui.statusline.insert" = { fg = "bg_dark", bg = "pink", modifiers = ["bold"] }
+"ui.statusline.select" = { fg = "bg_dark", bg = "cream", modifiers = ["bold"] }
+# Completion menu - styled and polished
+"ui.popup" = { fg = "cream", bg = "bg_float" }
+"ui.popup.info" = { fg = "muted_light", bg = "bg_float" }
+"ui.menu" = { fg = "cream", bg = "bg_float" }
+"ui.menu.selected" = { fg = "bg_dark", bg = "green", modifiers = ["bold"] }
+"ui.menu.scroll" = { fg = "green", bg = "bg_highlight" }
+"ui.selection" = { bg = "selection" }
+"ui.selection.primary" = { bg = "selection" }
+"ui.cursor" = { fg = "bg_dark", bg = "cream" }
+"ui.cursor.select" = { fg = "bg_dark", bg = "cream" }
+"ui.cursor.insert" = { fg = "bg_dark", bg = "cream" }
+"ui.cursor.match" = { fg = "green", modifiers = ["bold"] }
+"ui.cursor.primary" = { fg = "bg_dark", bg = "green" }
+"ui.cursor.primary.select" = { fg = "bg_dark", bg = "cream" }
+"ui.cursor.primary.insert" = { fg = "bg_dark", bg = "cream" }
+"ui.cursorline.primary" = { bg = "bg_highlight" }
+"ui.cursorline.secondary" = { bg = "bg_highlight" }
+"ui.text" = { fg = "cream" }
+"ui.text.focus" = { fg = "cream", modifiers = ["bold"] }
+"ui.text.inactive" = { fg = "muted" }
+"ui.text.info" = { fg = "muted_light" }
+"ui.text.directory" = { fg = "blue" }
+"ui.virtual" = { fg = "muted" }
+"ui.virtual.whitespace" = { fg = "muted" }
+"ui.virtual.ruler" = { bg = "bg_highlight" }
+"ui.virtual.indent-guide" = { fg = "muted" }
+"ui.virtual.inlay-hint" = { fg = "muted" }
+"ui.virtual.inlay-hint.parameter" = { fg = "muted" }
+"ui.virtual.inlay-hint.type" = { fg = "muted" }
+"ui.virtual.wrap" = { fg = "muted" }
+"ui.virtual.jump-label" = { fg = "bg_dark", bg = "green", modifiers = ["bold"] }
+"ui.help" = { fg = "cream", bg = "bg_dark" }
+"ui.bufferline" = { fg = "muted" }
+"ui.bufferline.active" = { fg = "cream", modifiers = ["bold"] }
+"ui.bufferline.background" = { }
+"ui.gutter" = { }
+"ui.gutter.selected" = { }
+"ui.highlight" = { bg = "selection" }
+"ui.highlight.frameline" = { bg = "selection" }
+"ui.debug" = { fg = "orange" }
+"ui.debug.breakpoint" = { fg = "red" }
+"ui.debug.active" = { fg = "green" }
+
+# Diagnostics
+"diagnostic" = { }
+"diagnostic.hint" = { underline = { style = "curl", color = "green" } }
+"diagnostic.info" = { underline = { style = "curl", color = "blue" } }
+"diagnostic.warning" = { underline = { style = "curl", color = "yellow" } }
+"diagnostic.error" = { underline = { style = "curl", color = "red" } }
+"diagnostic.unnecessary" = { modifiers = ["dim"] }
+"diagnostic.deprecated" = { modifiers = ["crossed_out"] }
+
+# Diff
+"diff.plus" = { fg = "green" }
+"diff.plus.gutter" = { fg = "green" }
+"diff.minus" = { fg = "red" }
+"diff.minus.gutter" = { fg = "red" }
+"diff.delta" = { fg = "yellow" }
+"diff.delta.gutter" = { fg = "yellow" }
+"diff.delta.moved" = { fg = "blue" }
+
+# Syntax Highlighting
+"attribute" = { fg = "pink" }
+"comment" = { fg = "muted", modifiers = ["italic"] }
+"comment.documentation" = { fg = "muted", modifiers = ["italic"] }
+"comment.line" = { fg = "muted", modifiers = ["italic"] }
+"comment.block" = { fg = "muted", modifiers = ["italic"] }
+"constant" = { fg = "orange" }
+"constant.numeric" = { fg = "orange" }
+"constant.numeric.integer" = { fg = "orange" }
+"constant.numeric.float" = { fg = "orange" }
+"constant.character" = { fg = "orange" }
+"constant.character.escape" = { fg = "pink" }
+"constant.builtin" = { fg = "orange", modifiers = ["bold"] }
+"constant.builtin.boolean" = { fg = "orange" }
+"constructor" = { fg = "green" }
+"function" = { fg = "green" }
+"function.builtin" = { fg = "green", modifiers = ["bold"] }
+"function.macro" = { fg = "pink" }
+"function.method" = { fg = "green" }
+"function.special" = { fg = "green" }
+"keyword" = { fg = "pink" }
+"keyword.control" = { fg = "pink" }
+"keyword.control.conditional" = { fg = "pink" }
+"keyword.control.repeat" = { fg = "pink" }
+"keyword.control.import" = { fg = "pink" }
+"keyword.control.return" = { fg = "pink" }
+"keyword.control.exception" = { fg = "pink" }
+"keyword.operator" = { fg = "pink" }
+"keyword.directive" = { fg = "pink" }
+"keyword.function" = { fg = "pink" }
+"keyword.storage" = { fg = "pink" }
+"keyword.storage.type" = { fg = "pink" }
+"keyword.storage.modifier" = { fg = "pink" }
+"label" = { fg = "blue" }
+"namespace" = { fg = "cream" }
+"operator" = { fg = "cream" }
+"punctuation" = { fg = "cream" }
+"punctuation.bracket" = { fg = "cream" }
+"punctuation.delimiter" = { fg = "cream" }
+"punctuation.special" = { fg = "pink" }
+"special" = { fg = "pink" }
+"string" = { fg = "green_soft" }
+"string.regexp" = { fg = "orange" }
+"string.special" = { fg = "pink" }
+"string.special.path" = { fg = "green_soft" }
+"string.special.url" = { fg = "blue", modifiers = ["underlined"] }
+"string.special.symbol" = { fg = "orange" }
+"tag" = { fg = "pink" }
+"tag.builtin" = { fg = "pink" }
+"type" = { fg = "yellow" }
+"type.builtin" = { fg = "yellow" }
+"type.enum" = { fg = "yellow" }
+"type.enum.variant" = { fg = "orange" }
+"type.parameter" = { fg = "yellow", modifiers = ["italic"] }
+"variable" = { fg = "cream" }
+"variable.builtin" = { fg = "orange" }
+"variable.other" = { fg = "cream" }
+"variable.other.member" = { fg = "cream" }
+"variable.parameter" = { fg = "cream", modifiers = ["italic"] }
+
+# Markup
+"markup" = { fg = "cream" }
+"markup.heading" = { fg = "green", modifiers = ["bold"] }
+"markup.heading.marker" = { fg = "muted" }
+"markup.heading.1" = { fg = "green", modifiers = ["bold"] }
+"markup.heading.2" = { fg = "green", modifiers = ["bold"] }
+"markup.heading.3" = { fg = "green", modifiers = ["bold"] }
+"markup.heading.4" = { fg = "green", modifiers = ["bold"] }
+"markup.heading.5" = { fg = "green", modifiers = ["bold"] }
+"markup.heading.6" = { fg = "green", modifiers = ["bold"] }
+"markup.list" = { fg = "pink" }
+"markup.list.unnumbered" = { fg = "pink" }
+"markup.list.numbered" = { fg = "pink" }
+"markup.list.checked" = { fg = "green" }
+"markup.list.unchecked" = { fg = "muted" }
+"markup.bold" = { modifiers = ["bold"] }
+"markup.italic" = { modifiers = ["italic"] }
+"markup.strikethrough" = { modifiers = ["crossed_out"] }
+"markup.link" = { fg = "blue" }
+"markup.link.url" = { fg = "blue", modifiers = ["underlined"] }
+"markup.link.text" = { fg = "green" }
+"markup.link.label" = { fg = "green" }
+"markup.quote" = { fg = "muted", modifiers = ["italic"] }
+"markup.raw" = { fg = "orange" }
+"markup.raw.inline" = { fg = "orange" }
+"markup.raw.block" = { fg = "orange" }
+
+[palette]
+bg_dark = "#16161e"
+bg_float = "#1a1b26"
+bg_highlight = "#292e42"
+selection = "#364a82"
+cream = "#f5f2e9"
+cream_dim = "#b8b5ad"
+green = "#7ba884"
+green_soft = "#9ece6a"
+green_dark = "#4c7254"
+green_bright = "#98c379"
+pink = "#d28ea6"
+pink_bright = "#e8a2ba"
+muted = "#636e72"
+muted_light = "#8b949e"
+orange = "#ff9e64"
+yellow = "#e0af68"
+blue = "#7aa2f7"
+red = "#f7768e"
